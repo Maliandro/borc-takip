@@ -1,4 +1,5 @@
 // Borç Pusulası — ikon üretici. SVG -> PNG (sharp).
+// sharp yalnızca yerel geliştirmede gerekir: npm run icons:install
 const fs = require('fs');
 const path = require('path');
 const sharp = require('sharp');
